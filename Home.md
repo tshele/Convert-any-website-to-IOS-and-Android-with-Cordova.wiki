@@ -25,3 +25,4 @@ in my case it will be sudo cordova create artificialdev com.yourdomain.artificia
 * In Android Studio follow the same procedure as in IOS. Open your Android project in Android Studio and run it and customise it as per your wishes i.e changing Icons and so on.
 
 * Then you have built an IOS and Android app for your website, you publish it as per your wishes.
+
